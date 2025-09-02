@@ -1,6 +1,6 @@
 module Xmldsig
   class Transforms < Array
-    class AttachmentContentSignatureTransform < Transform
+    class AttachmentContentSignature < Transform
       def transform
         node
       end

@@ -24,7 +24,7 @@ module Xmldsig
         when "http://www.w3.org/TR/1999/REC-xpath-19991116"
           Transforms::XPath.new(node, transform_node)
         when "http://docs.oasis-open.org/wss/oasis-wss-SwAProfile-1.1#Attachment-Content-Signature-Transform"
-          Transforms::AttachmentContentSignatureTransform.new(node, transform_node)
+          Transforms::AttachmentContentSignature.new(node, transform_node)
       end
     end
 
